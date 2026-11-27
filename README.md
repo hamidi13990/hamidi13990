@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://hamidi13990.github.io/ElectrooVibe.github.io/"><img src="https://img.shields.io/badge/Website-ElectrooVibe-22d3ee?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://hamidi13990.github.io/ElectrooVibe.github.io/links.html"><img src="https://img.shields.io/badge/All_Links-Hub-22d3ee?style=flat-square" alt="Links Hub"></a>
   <a href="https://www.linkedin.com/in/j-hrad-1109152a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:javad.hamidi13990@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -60,10 +61,12 @@ I am an electronics engineer based in Iran, working across the full journey of a
 
 مستندات کامل پروژه‌ها به‌زودی در [وب‌سایت من](https://hamidi13990.github.io/ElectrooVibe.github.io/) منتشر می‌شود.
 
+همه راه‌های ارتباطی من در یک صفحه: [لینک‌هاب ElectrooVibe](https://hamidi13990.github.io/ElectrooVibe.github.io/links.html)
+
 </div>
 
 ---
 
 ## Connect with Me
 
-[Website](https://hamidi13990.github.io/ElectrooVibe.github.io/) · [LinkedIn](https://www.linkedin.com/in/j-hrad-1109152a1/) · [Email](mailto:javad.hamidi13990@gmail.com)
+**[Links Hub](https://hamidi13990.github.io/ElectrooVibe.github.io/links.html)** — all my links in one page · [Website](https://hamidi13990.github.io/ElectrooVibe.github.io/) · [LinkedIn](https://www.linkedin.com/in/j-hrad-1109152a1/) · [Email](mailto:javad.hamidi13990@gmail.com)
